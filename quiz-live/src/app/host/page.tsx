@@ -181,7 +181,9 @@ function HostInner() {
             <div className="kicker">Ведущий / помощник · {code}</div>
             <h1 style={{ fontSize: 26 }}>{state?.title}</h1>
             <p className="muted" style={{ margin: 0 }}>
-              Стол входит на главной по коду. Ссылка для столов — корень сайта.
+              Пульт — только на ноутбуке (тут ключи). На проектор открой{" "}
+              <a href={`/display?code=${encodeURIComponent(code)}`}>/display?code={code}</a>.
+              После «Закрыть и проверить» ответ виден столам и на зале.
             </p>
           </div>
           <div style={{ textAlign: "right" }}>

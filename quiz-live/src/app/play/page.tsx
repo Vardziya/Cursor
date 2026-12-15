@@ -18,6 +18,10 @@ type State = {
     options: { letter: string; text: string }[] | null;
     multi: boolean;
     timer: number | null;
+    revealed?: boolean;
+    answer?: string | null;
+    why?: string | null;
+    question?: string | null;
   } | null;
   leaderboard: { name: string; total: number }[];
 };
@@ -140,7 +144,11 @@ function PlayInner() {
               {open ? `${state?.remainingSec ?? 0}s` : "—"}
             </div>
             <div className="muted">
-              {open ? "можно менять ответ" : "ожидание ведущего"}
+              {open
+                ? "можно менять ответ"
+                : slide?.revealed
+                  ? "ответ открыт"
+                  : "ожидание ведущего"}
             </div>
           </div>
         </div>
@@ -222,6 +230,20 @@ function PlayInner() {
                   Сохранить ответ
                 </button>
               )}
+
+              {slide.revealed && (slide.answer || slide.type === "answer") ? (
+                <div className="card" style={{ background: "#0b0f15" }}>
+                  <div className="kicker">Правильный ответ</div>
+                  <div style={{ fontSize: 36, color: "var(--ok)", fontWeight: 800 }}>
+                    {slide.answer}
+                  </div>
+                  {slide.question && slide.type === "answer" ? (
+                    <p className="muted">{slide.question}</p>
+                  ) : null}
+                  {slide.why ? <p style={{ margin: "8px 0 0" }}>{slide.why}</p> : null}
+                </div>
+              ) : null}
+
               {msg ? (
                 <p style={{ color: "var(--ok)", margin: 0 }}>{msg}</p>
               ) : null}

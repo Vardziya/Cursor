@@ -89,23 +89,42 @@ export function publicSlide(index: number) {
   };
 }
 
+/** Экран зала/стола: ключ только после закрытия приёма или на слайде «Ответ». */
+export function audienceSlide(room: RoomRow) {
+  const base = publicSlide(room.slide_index);
+  const s = SLIDES[room.slide_index];
+  if (!base || !s) return null;
+  const reveal =
+    s.type === "answer" ||
+    (s.type === "question" && room.phase === "closed" && !room.accepting_answers);
+  if (!reveal) return { ...base, revealed: false as const };
+  return {
+    ...base,
+    revealed: true as const,
+    answer: s.answer,
+    why: s.why,
+    question: s.question || s.title,
+  };
+}
+
 export function hostSlide(index: number) {
   const base = publicSlide(index);
   const s = SLIDES[index];
   if (!base || !s) return null;
   return {
     ...base,
+    revealed: true as const,
     answer: s.answer,
     why: s.why,
     question: s.question,
   };
 }
 
-export async function roomState(room: RoomRow, role: "host" | "team") {
+export async function roomState(room: RoomRow, role: "host" | "team" | "display") {
   const slide =
     role === "host"
       ? hostSlide(room.slide_index)
-      : publicSlide(room.slide_index);
+      : audienceSlide(room);
   const board = await leaderboard(room.id);
   const timerEndsAt = room.timer_ends_at
     ? new Date(room.timer_ends_at).toISOString()

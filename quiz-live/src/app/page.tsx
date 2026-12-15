@@ -82,8 +82,8 @@ export default function HomePage() {
         <div className="kicker">Режим · стол = 1 устройство</div>
         <h1>Живой квиз</h1>
         <p className="muted">
-          Команда заходит по коду комнаты и названию стола. Ведущий и помощник —
-          один пароль. Печатные бланки остаются запасным режимом.
+          Команда — по коду и названию стола. Ведущий/помощник — один пароль.
+          На проектор — отдельный экран «Зал» (без пульта и без ключей до раскрытия).
         </p>
         <div className="row">
           <button type="button" className={tab === "join" ? "" : "secondary"} onClick={() => setTab("join")}>
@@ -95,6 +95,9 @@ export default function HomePage() {
           <button type="button" className={tab === "create" ? "" : "secondary"} onClick={() => setTab("create")}>
             Создать комнату
           </button>
+          <a href="/display" className="secondary" style={{ padding: "12px 16px", borderRadius: 12, textDecoration: "none", border: "1px solid var(--line)", color: "var(--text)", background: "var(--panel)", fontWeight: 800 }}>
+            Зал / проектор
+          </a>
         </div>
 
         {tab === "join" && (
