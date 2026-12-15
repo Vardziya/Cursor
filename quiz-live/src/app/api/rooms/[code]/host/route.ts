@@ -64,6 +64,15 @@ export async function POST(
       [ends, room.id],
     );
   } else if (action === "closeAnswers") {
+    if (!room.accepting_answers) {
+      return NextResponse.json(
+        {
+          ok: false,
+          error: "Сначала откройте приём ответов — иначе нельзя закрыть и раскрыть ключ",
+        },
+        { status: 400 },
+      );
+    }
     room = await closeAnswers(room);
   } else if (action === "rescore") {
     const slide = SLIDES[room.slide_index];

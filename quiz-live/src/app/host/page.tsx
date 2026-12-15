@@ -236,7 +236,17 @@ function HostInner() {
           >
             Открыть приём ({slide?.timer || 45}s)
           </button>
-          <button type="button" className="secondary" onClick={() => host("closeAnswers")}>
+          <button
+            type="button"
+            className="secondary"
+            disabled={!state?.acceptingAnswers}
+            title={
+              state?.acceptingAnswers
+                ? "Закрыть приём и показать ключ залу/столам"
+                : "Сначала нажмите «Открыть приём»"
+            }
+            onClick={() => host("closeAnswers")}
+          >
             Закрыть и проверить
           </button>
         </div>

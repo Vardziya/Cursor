@@ -194,6 +194,10 @@ export async function maybeAutoCloseTimer(room: RoomRow) {
 }
 
 export async function closeAnswers(room: RoomRow) {
+  // Без открытого приёма нельзя «закрыть» — иначе phase=closed светит ключ на зале.
+  if (!room.accepting_answers) {
+    return room;
+  }
   const slide = SLIDES[room.slide_index];
   const qid = slide ? slideKey(slide, room.slide_index) : null;
   await sql(
