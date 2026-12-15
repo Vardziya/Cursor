@@ -23,6 +23,7 @@ type State = {
     why?: string | null;
     question?: string | null;
   } | null;
+  showLeaderboard?: boolean;
   leaderboard: { name: string; total: number }[];
 };
 
@@ -261,27 +262,29 @@ function PlayInner() {
           )}
         </div>
 
-        <div className="card">
-          <h3>Таблица</h3>
-          <table className="table">
-            <thead>
-              <tr>
-                <th>#</th>
-                <th>Стол</th>
-                <th>Очки</th>
-              </tr>
-            </thead>
-            <tbody>
-              {(state?.leaderboard || []).map((row, i) => (
-                <tr key={row.name}>
-                  <td>{i + 1}</td>
-                  <td>{row.name}</td>
-                  <td>{row.total}</td>
+        {state?.showLeaderboard ? (
+          <div className="card">
+            <h3>Таблица · конец раунда</h3>
+            <table className="table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Стол</th>
+                  <th>Очки</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+              </thead>
+              <tbody>
+                {(state.leaderboard || []).map((row, i) => (
+                  <tr key={row.name}>
+                    <td>{i + 1}</td>
+                    <td>{row.name}</td>
+                    <td>{row.total}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : null}
       </div>
     </main>
   );

@@ -8,6 +8,7 @@ type State = {
   acceptingAnswers: boolean;
   remainingSec: number;
   phase: string;
+  showLeaderboard?: boolean;
   slide: {
     type: string;
     code: string | null;
@@ -31,7 +32,6 @@ function DisplayInner() {
   const codeParam = (sp.get("code") || "").trim();
   const [code, setCode] = useState(codeParam);
   const [state, setState] = useState<State | null>(null);
-  const [showBoard, setShowBoard] = useState(false);
 
   const refresh = useCallback(async () => {
     if (!codeParam) return;
@@ -54,8 +54,7 @@ function DisplayInner() {
           <div className="kicker">Проектор / зал</div>
           <h1>Экран на проектор</h1>
           <p className="muted">
-            Без пульта и без ключей до раскрытия. Ведущий листает на ноутбуке, сюда
-            выводится то же содержимое для зала.
+            Без пульта и без ключей до раскрытия. Таблица — только в конце раунда.
           </p>
           <input
             value={code}
@@ -77,6 +76,7 @@ function DisplayInner() {
 
   const slide = state?.slide;
   const open = !!state?.acceptingAnswers;
+  const showBoard = !!state?.showLeaderboard;
 
   return (
     <main
@@ -89,19 +89,17 @@ function DisplayInner() {
           {slide?.round ? ` · ${slide.round}` : ""}
           {slide?.code ? ` · ${slide.code}` : ""}
         </div>
-        <div className="row">
-          <button type="button" className="secondary" onClick={() => setShowBoard((v) => !v)}>
-            {showBoard ? "Слайд" : "Таблица"}
-          </button>
-          <div className={`timer ${open && (state?.remainingSec || 0) <= 10 ? "danger" : ""}`}>
-            {open ? `${state?.remainingSec ?? 0}s` : slide?.revealed ? "ответ" : ""}
-          </div>
+        <div className={`timer ${open && (state?.remainingSec || 0) <= 10 ? "danger" : ""}`}>
+          {open ? `${state?.remainingSec ?? 0}s` : slide?.revealed ? "ответ" : ""}
         </div>
       </div>
 
       {showBoard ? (
         <div className="card" style={{ flex: 1 }}>
           <h2 style={{ fontSize: 40, marginBottom: 20 }}>Турнирная таблица</h2>
+          <p className="muted" style={{ fontSize: 20, marginTop: 0 }}>
+            Конец раунда · дальше таблица скрыта до следующего финиша
+          </p>
           <table className="table" style={{ fontSize: 28 }}>
             <thead>
               <tr>

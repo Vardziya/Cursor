@@ -120,12 +120,23 @@ export function hostSlide(index: number) {
   };
 }
 
+/** Таблица для зала/столов — только конец раунда / промежуточный итог / финал. */
+export function isLeaderboardMoment(index: number): boolean {
+  const s = SLIDES[index];
+  if (!s) return false;
+  if (s.type === "round-end" || s.type === "awards") return true;
+  if (s.id === "mid-score" || s.id === "closing") return true;
+  return false;
+}
+
 export async function roomState(room: RoomRow, role: "host" | "team" | "display") {
   const slide =
     role === "host"
       ? hostSlide(room.slide_index)
       : audienceSlide(room);
   const board = await leaderboard(room.id);
+  const showLeaderboard =
+    role === "host" ? true : isLeaderboardMoment(room.slide_index);
   const timerEndsAt = room.timer_ends_at
     ? new Date(room.timer_ends_at).toISOString()
     : null;
@@ -134,7 +145,11 @@ export async function roomState(room: RoomRow, role: "host" | "team" | "display"
     ? Math.max(0, new Date(timerEndsAt).getTime() - now)
     : 0;
 
-  if (role === "team") {
+  const publicBoard = showLeaderboard
+    ? board.map((b) => ({ name: b.name, total: b.total }))
+    : [];
+
+  if (role === "team" || role === "display") {
     return {
       code: room.code,
       title: room.title,
@@ -145,12 +160,9 @@ export async function roomState(room: RoomRow, role: "host" | "team" | "display"
       slide,
       timerEndsAt,
       remainingSec: Math.ceil(remainingMs / 1000),
-      // no team UUIDs / banks for public poll — only names + totals
+      showLeaderboard,
       teams: [] as { id: string; name: string; r5Bank: number }[],
-      leaderboard: board.map((b) => ({
-        name: b.name,
-        total: b.total,
-      })),
+      leaderboard: publicBoard,
     };
   }
 
@@ -169,6 +181,7 @@ export async function roomState(room: RoomRow, role: "host" | "team" | "display"
     slide,
     timerEndsAt,
     remainingSec: Math.ceil(remainingMs / 1000),
+    showLeaderboard: true,
     teams: teams.map((t) => ({ id: t.id, name: t.name, r5Bank: t.r5_bank })),
     leaderboard: board,
   };
