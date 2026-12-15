@@ -2,6 +2,10 @@ import bcrypt from "bcryptjs";
 import { sql, newId } from "./db";
 import { SLIDES, slideKey } from "./content";
 import { leaderboard, scoreQuestionForRoom } from "./scoring";
+import { hitRateLimit } from "./rate-limit";
+
+export const MAX_TEAMS_PER_ROOM = 24;
+export const MIN_HOST_PASSWORD = 8;
 
 export type RoomRow = {
   id: string;
@@ -29,9 +33,16 @@ export async function createRoom(opts: {
   title?: string;
 }) {
   const code = opts.code.trim().toUpperCase().replace(/[^A-Z0-9]/g, "");
-  if (code.length < 3) throw new Error("Код комнаты: минимум 3 символа");
-  if (!opts.password || opts.password.length < 4)
-    throw new Error("Пароль ведущего: минимум 4 символа");
+  if (code.length < 4 || code.length > 12) {
+    throw new Error("Код комнаты: 4–12 латинских букв/цифр");
+  }
+  if (!opts.password || opts.password.length < MIN_HOST_PASSWORD) {
+    throw new Error(`Пароль ведущего: минимум ${MIN_HOST_PASSWORD} символов`);
+  }
+  const title = String(opts.title || "Квиз вечера").trim().slice(0, 80);
+  if (await hitRateLimit("create-room", "global", 15, 600)) {
+    throw new Error("Слишком много попыток создать комнату — подождите");
+  }
   const existing = await getRoomByCode(code);
   if (existing) throw new Error("Комната с таким кодом уже есть");
   const id = newId();
@@ -39,13 +50,20 @@ export async function createRoom(opts: {
   await sql(
     `insert into rooms (id, code, host_password_hash, mode, title)
      values ($1,$2,$3,'table',$4)`,
-    [id, code, hash, opts.title || "Квиз вечера"],
+    [id, code, hash, title || "Квиз вечера"],
   );
   return { id, code };
 }
 
 export async function verifyHost(room: RoomRow, password: string) {
-  return bcrypt.compare(password, room.host_password_hash);
+  const ok = await bcrypt.compare(password, room.host_password_hash);
+  if (!ok) {
+    // count only failures so host polling does not lock itself out
+    if (await hitRateLimit("host-auth-fail", room.code, 20, 300)) {
+      return false;
+    }
+  }
+  return ok;
 }
 
 export function publicSlide(index: number) {
@@ -68,7 +86,6 @@ export function publicSlide(index: number) {
     multi: s.multi,
     timer: s.timer,
     items: s.items,
-    // never send answer/why to teams
   };
 }
 
@@ -89,10 +106,6 @@ export async function roomState(room: RoomRow, role: "host" | "team") {
     role === "host"
       ? hostSlide(room.slide_index)
       : publicSlide(room.slide_index);
-  const teams = await sql<{ id: string; name: string; r5_bank: number }>(
-    `select id, name, r5_bank from teams where room_id = $1 order by created_at`,
-    [room.id],
-  );
   const board = await leaderboard(room.id);
   const timerEndsAt = room.timer_ends_at
     ? new Date(room.timer_ends_at).toISOString()
@@ -101,6 +114,31 @@ export async function roomState(room: RoomRow, role: "host" | "team") {
   const remainingMs = timerEndsAt
     ? Math.max(0, new Date(timerEndsAt).getTime() - now)
     : 0;
+
+  if (role === "team") {
+    return {
+      code: room.code,
+      title: room.title,
+      mode: room.mode,
+      phase: room.phase,
+      acceptingAnswers: room.accepting_answers,
+      slideIndex: room.slide_index,
+      slide,
+      timerEndsAt,
+      remainingSec: Math.ceil(remainingMs / 1000),
+      // no team UUIDs / banks for public poll — only names + totals
+      teams: [] as { id: string; name: string; r5Bank: number }[],
+      leaderboard: board.map((b) => ({
+        name: b.name,
+        total: b.total,
+      })),
+    };
+  }
+
+  const teams = await sql<{ id: string; name: string; r5_bank: number }>(
+    `select id, name, r5_bank from teams where room_id = $1 order by created_at`,
+    [room.id],
+  );
 
   return {
     code: room.code,
@@ -137,4 +175,15 @@ export async function closeAnswers(room: RoomRow) {
     room.id,
   ]);
   return fresh[0]!;
+}
+
+export async function verifyTeamToken(teamId: string, roomId: string, token: string) {
+  const rows = await sql<{ id: string; token_hash: string; r5_bank: number }>(
+    `select id, token_hash, r5_bank from teams where id = $1 and room_id = $2`,
+    [teamId, roomId],
+  );
+  const row = rows[0];
+  if (!row || !row.token_hash) return null;
+  const ok = await bcrypt.compare(token, row.token_hash);
+  return ok ? row : null;
 }

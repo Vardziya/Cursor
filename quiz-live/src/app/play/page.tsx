@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
+import { Suspense, useCallback, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 
 type State = {
@@ -19,7 +19,6 @@ type State = {
     multi: boolean;
     timer: number | null;
   } | null;
-  teams: { id: string; name: string; r5Bank: number }[];
   leaderboard: { name: string; total: number }[];
 };
 
@@ -27,31 +26,59 @@ function PlayInner() {
   const sp = useSearchParams();
   const code = (sp.get("code") || "").trim();
   const teamId = (sp.get("teamId") || "").trim();
+  const tokenFromUrl = (sp.get("token") || "").trim();
+  const [token, setToken] = useState(tokenFromUrl);
+  const [teamName, setTeamName] = useState("");
+  const [r5Bank, setR5Bank] = useState(5);
   const [state, setState] = useState<State | null>(null);
   const [answer, setAnswer] = useState("");
   const [stake, setStake] = useState(1);
   const [msg, setMsg] = useState("");
   const [err, setErr] = useState("");
 
-  const me = useMemo(
-    () => state?.teams.find((t) => t.id === teamId),
-    [state, teamId],
-  );
+  useEffect(() => {
+    if (tokenFromUrl) {
+      setToken(tokenFromUrl);
+      return;
+    }
+    // restore token from localStorage if URL lost it
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (!k || !k.startsWith("quizTeam:")) continue;
+      try {
+        const v = JSON.parse(localStorage.getItem(k) || "{}");
+        if (
+          String(v.room).toUpperCase() === code.toUpperCase() &&
+          v.teamId === teamId &&
+          v.token
+        ) {
+          setToken(v.token);
+          setTeamName(v.name || "");
+          break;
+        }
+      } catch {
+        /* ignore */
+      }
+    }
+  }, [code, teamId, tokenFromUrl]);
 
   const refresh = useCallback(async () => {
-    if (!code) return;
-    const res = await fetch(`/api/rooms/${encodeURIComponent(code)}?role=team`);
+    if (!code || !teamId || !token) return;
+    const res = await fetch(`/api/rooms/${encodeURIComponent(code)}`);
     const data = await res.json();
     if (data.ok) setState(data.state);
     const ares = await fetch(
-      `/api/rooms/${encodeURIComponent(code)}/answer?teamId=${encodeURIComponent(teamId)}`,
+      `/api/rooms/${encodeURIComponent(code)}/answer?teamId=${encodeURIComponent(teamId)}&token=${encodeURIComponent(token)}`,
     );
     const adata = await ares.json();
-    if (adata.ok && adata.answer) {
-      setAnswer(adata.answer.text || "");
-      if (adata.answer.stake) setStake(adata.answer.stake);
+    if (adata.ok) {
+      if (adata.r5Bank != null) setR5Bank(adata.r5Bank);
+      if (adata.answer) {
+        setAnswer(adata.answer.text || "");
+        if (adata.answer.stake) setStake(adata.answer.stake);
+      }
     }
-  }, [code, teamId]);
+  }, [code, teamId, token]);
 
   useEffect(() => {
     refresh();
@@ -65,7 +92,7 @@ function PlayInner() {
     const res = await fetch(`/api/rooms/${encodeURIComponent(code)}/answer`, {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ teamId, answerText: answer, stake }),
+      body: JSON.stringify({ teamId, token, answerText: answer, stake }),
     });
     const data = await res.json();
     if (!data.ok) setErr(data.error || "Не сохранилось");
@@ -101,14 +128,20 @@ function PlayInner() {
       <div className="stack">
         <div className="row" style={{ justifyContent: "space-between" }}>
           <div>
-            <div className="kicker">{state?.title || "Квиз"} · код {code}</div>
-            <h1 style={{ fontSize: 28 }}>{me?.name || "Стол"}</h1>
+            <div className="kicker">
+              {state?.title || "Квиз"} · код {code}
+            </div>
+            <h1 style={{ fontSize: 28 }}>{teamName || "Стол"}</h1>
           </div>
           <div style={{ textAlign: "right" }}>
-            <div className={`timer ${state && state.remainingSec <= 10 ? "danger" : ""}`}>
+            <div
+              className={`timer ${state && state.remainingSec <= 10 ? "danger" : ""}`}
+            >
               {open ? `${state?.remainingSec ?? 0}s` : "—"}
             </div>
-            <div className="muted">{open ? "можно менять ответ" : "ожидание ведущего"}</div>
+            <div className="muted">
+              {open ? "можно менять ответ" : "ожидание ведущего"}
+            </div>
           </div>
         </div>
 
@@ -138,7 +171,12 @@ function PlayInner() {
                         className={`opt ${selected ? "selected" : ""}`}
                         disabled={!open}
                         onClick={() => toggleLetter(o.letter)}
-                        style={{ textAlign: "left", background: "transparent", color: "inherit", fontWeight: 500 }}
+                        style={{
+                          textAlign: "left",
+                          background: "transparent",
+                          color: "inherit",
+                          fontWeight: 500,
+                        }}
                       >
                         <span className="letter">{o.letter}</span>
                         <span>{o.text}</span>
@@ -161,7 +199,7 @@ function PlayInner() {
               {isR5 && isQ ? (
                 <label className="stack">
                   <span className="muted">
-                    Ставка (банк {me?.r5Bank ?? 5}, макс 3)
+                    Ставка (банк {r5Bank}, макс 3)
                   </span>
                   <select
                     disabled={!open}
@@ -169,7 +207,7 @@ function PlayInner() {
                     onChange={(e) => setStake(Number(e.target.value))}
                   >
                     {[1, 2, 3]
-                      .filter((s) => s <= (me?.r5Bank ?? 5))
+                      .filter((s) => s <= r5Bank)
                       .map((s) => (
                         <option key={s} value={s}>
                           {s}
@@ -180,12 +218,21 @@ function PlayInner() {
               ) : null}
 
               {(isQ || isTask) && (
-                <button type="button" disabled={!open} onClick={save}>
+                <button type="button" disabled={!open || !token} onClick={save}>
                   Сохранить ответ
                 </button>
               )}
-              {msg ? <p style={{ color: "var(--ok)", margin: 0 }}>{msg}</p> : null}
-              {err ? <p style={{ color: "var(--danger)", margin: 0 }}>{err}</p> : null}
+              {msg ? (
+                <p style={{ color: "var(--ok)", margin: 0 }}>{msg}</p>
+              ) : null}
+              {err ? (
+                <p style={{ color: "var(--danger)", margin: 0 }}>{err}</p>
+              ) : null}
+              {!token ? (
+                <p style={{ color: "var(--danger)", margin: 0 }}>
+                  Нет токена стола — зайдите снова с главной.
+                </p>
+              ) : null}
             </>
           ) : (
             <p className="muted">Ждём слайд от ведущего…</p>

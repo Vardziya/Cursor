@@ -17,7 +17,12 @@ async function authRoom(code: string, password: string) {
   const room = await getRoomByCode(code);
   if (!room) return { error: "Комната не найдена", status: 404 as const };
   const ok = await verifyHost(room, password);
-  if (!ok) return { error: "Неверный пароль", status: 401 as const };
+  if (!ok) {
+    return {
+      error: "Неверный пароль или слишком много попыток",
+      status: 401 as const,
+    };
+  }
   return { room };
 }
 

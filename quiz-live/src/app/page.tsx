@@ -17,19 +17,32 @@ export default function HomePage() {
     setBusy(true);
     setError("");
     try {
+      const roomCode = code.trim().toUpperCase();
+      let savedToken = "";
+      try {
+        const raw = localStorage.getItem(`quizTeam:${roomCode}:${name.trim()}`);
+        if (raw) savedToken = JSON.parse(raw).token || "";
+      } catch {
+        /* ignore */
+      }
       const res = await fetch(`/api/rooms/${encodeURIComponent(code)}/join`, {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ name }),
+        body: JSON.stringify({ name, token: savedToken || undefined }),
       });
       const data = await res.json();
       if (!data.ok) throw new Error(data.error || "Ошибка");
       localStorage.setItem(
-        `quizTeam:${data.team.id}`,
-        JSON.stringify({ room: code.toUpperCase(), teamId: data.team.id, name: data.team.name }),
+        `quizTeam:${roomCode}:${data.team.name}`,
+        JSON.stringify({
+          room: roomCode,
+          teamId: data.team.id,
+          name: data.team.name,
+          token: data.team.token,
+        }),
       );
       router.push(
-        `/play?code=${encodeURIComponent(code.trim())}&teamId=${encodeURIComponent(data.team.id)}`,
+        `/play?code=${encodeURIComponent(code.trim())}&teamId=${encodeURIComponent(data.team.id)}&token=${encodeURIComponent(data.team.token)}`,
       );
     } catch (e) {
       setError(e instanceof Error ? e.message : "Ошибка");
@@ -110,6 +123,9 @@ export default function HomePage() {
               <span className="muted">Пароль ведущего / помощника</span>
               <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} />
             </label>
+            <p className="muted" style={{ margin: 0, fontSize: 13 }}>
+              Тот же пароль, что при создании комнаты (от 8 символов).
+            </p>
             <button type="button" onClick={goHost}>
               Открыть пульт
             </button>
@@ -128,7 +144,12 @@ export default function HomePage() {
             </label>
             <label className="stack">
               <span className="muted">Пароль ведущего (= помощник)</span>
-              <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} />
+              <input
+                type="password"
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                placeholder="минимум 8 символов"
+              />
             </label>
             <button type="button" disabled={busy} onClick={create}>
               Создать и открыть пульт

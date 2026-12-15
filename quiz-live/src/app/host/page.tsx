@@ -79,11 +79,16 @@ function HostInner() {
   }, [code]);
 
   const refresh = useCallback(async () => {
-    if (!code) return;
-    const res = await fetch(`/api/rooms/${encodeURIComponent(code)}?role=host`);
+    if (!code || !password) return;
+    const res = await fetch(`/api/rooms/${encodeURIComponent(code)}/host`, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ password, action: "ping" }),
+    });
     const data = await res.json();
     if (data.ok) setState(data.state);
-  }, [code]);
+    else if (res.status === 401) setAuthed(false);
+  }, [code, password]);
 
   useEffect(() => {
     if (!authed) return;
