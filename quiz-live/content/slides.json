@@ -1,0 +1,2461 @@
+[
+  {
+    "type": "title",
+    "id": "title",
+    "code": null,
+    "round": null,
+    "title": "Квиз вечера",
+    "subtitle": "Знакомство · мемы · кино · логика · ставка · станция",
+    "meta": null,
+    "body": null,
+    "note": "Нажми Space / → чтобы начать · H — подсказки ведущему",
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "rules",
+    "id": "rules",
+    "code": null,
+    "round": null,
+    "title": "Пять правил",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": [
+      "Один бланк на стол",
+      "Совещайтесь тихо",
+      "Спор → ведущий один раз",
+      "Дух важнее идеальной точности",
+      "Телефоны — не гуглить ответы"
+    ]
+  },
+  {
+    "type": "task",
+    "id": "name-motto",
+    "code": null,
+    "round": "Вход",
+    "title": "Название и девиз",
+    "subtitle": null,
+    "meta": null,
+    "body": "Придумайте название команды и короткий девиз.\nНапишите на табличке / бланке.\nК микрофону выходить не нужно.",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": 240,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "round",
+    "id": "r1-title",
+    "code": null,
+    "round": "Раунд 1",
+    "title": "Кто мы?",
+    "subtitle": "Знакомство за столом · сдали бланк → 5 баллов",
+    "meta": "~10–12 минут",
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "task",
+    "id": "r1-facts",
+    "code": null,
+    "round": "R1 · 1.2",
+    "title": "Три необычных факта",
+    "subtitle": null,
+    "meta": null,
+    "body": "Про людей за вашим столом.\n«Все здесь работают» — не считается.",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": 150,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "task",
+    "id": "r1-compose",
+    "code": null,
+    "round": "R1 · 1.3",
+    "title": "Состав команды",
+    "subtitle": null,
+    "meta": null,
+    "body": "Сколько пишет код\nСколько управляет продуктом / проектом\nСколько из другого города",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": 120,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "task",
+    "id": "r1-names",
+    "code": null,
+    "round": "R1 · 1.4",
+    "title": "Имена",
+    "subtitle": null,
+    "meta": null,
+    "body": "Назовите столько имён, сколько успеете.\nБез подсказок с бейджей.\nОриентир: ≥ 7",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": 90,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "task",
+    "id": "r1-tenure",
+    "code": null,
+    "round": "R1 · 1.5",
+    "title": "Дольше всех / новее всех",
+    "subtitle": null,
+    "meta": null,
+    "body": "Имена + примерно сколько (лет / месяцев).",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": 90,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "task",
+    "id": "r1-symbol",
+    "code": null,
+    "round": "R1 · 1.6",
+    "title": "Символ команды",
+    "subtitle": null,
+    "meta": null,
+    "body": "Один эмодзи или простой рисунок.",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": 60,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "info",
+    "id": "r1-done",
+    "code": null,
+    "round": null,
+    "title": "Сдайте бланк R1",
+    "subtitle": null,
+    "meta": null,
+    "body": "На край стола.\nПомощник: галочка «сдан → +5».",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "round-end",
+    "id": "r1-end",
+    "code": null,
+    "round": "Раунд 1",
+    "title": "Конец раунда 1",
+    "subtitle": "Сдаём бланки · помощник считает",
+    "meta": "Дальше — ответы / следующий блок",
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "round",
+    "id": "r2-title",
+    "code": null,
+    "round": "Раунд 2",
+    "title": "ИТ · Agile · мемы · компания",
+    "subtitle": "11 вопросов · 1 балл за верный",
+    "meta": "~14–18 минут · таймер ~45 сек",
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "2.1",
+    "code": "2.1",
+    "round": "R2",
+    "title": "Почему, согласно главному неписаному правилу ИТ-индустрии, категорически запрещено выкатывать релиз в пятницу вечером?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Серверы уходят на выходные"
+      },
+      {
+        "letter": "Б",
+        "text": "Вся команда вместо отдыха будет чинить прод до утра понедельника"
+      },
+      {
+        "letter": "В",
+        "text": "По пятницам не работает Git"
+      },
+      {
+        "letter": "Г",
+        "text": "Упадет курс акций компании"
+      }
+    ],
+    "answer": "Б",
+    "question": null,
+    "why": "Классика ИТ: пятничный деплой — команда чинит прод вместо выходных.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "2.2",
+    "code": "2.2",
+    "round": "R2",
+    "title": "Что в философии Agile означает термин «Bus factor» (фактор автобуса)?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Время, за которое разработчик добирается до офиса"
+      },
+      {
+        "letter": "Б",
+        "text": "Количество багов, которое можно «провезти зайцем» в прод"
+      },
+      {
+        "letter": "В",
+        "text": "Минимальное число участников команды, после исчезновения которых проект встанет"
+      },
+      {
+        "letter": "Г",
+        "text": "Скорость закрытия задач в конце спринта"
+      }
+    ],
+    "answer": "В",
+    "question": null,
+    "why": "Bus factor — сколько людей должны «выпасть», чтобы проект встал из‑за знаний в одной голове.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "2.3",
+    "code": "2.3",
+    "round": "R2",
+    "title": "Что такое «галлюцинации» у больших языковых моделей (LLM)?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Сбой видеокарты при генерации картинок"
+      },
+      {
+        "letter": "Б",
+        "text": "Генерация уверенного, правдоподобного, но полностью выдуманного ответа"
+      },
+      {
+        "letter": "В",
+        "text": "Бесконечный цикл повторения одного слова"
+      },
+      {
+        "letter": "Г",
+        "text": "Попытка нейросети захватить сервер"
+      }
+    ],
+    "answer": "Б",
+    "question": null,
+    "why": "Галлюцинации LLM — уверенный, правдоподобный, но выдуманный ответ.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "2.4",
+    "code": "2.4",
+    "round": "R2",
+    "title": "Откуда пошло выражение «резиновая уточка» (Rubber Duck Debugging)?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Из-за логотипа популярного браузера"
+      },
+      {
+        "letter": "Б",
+        "text": "Метод отладки: объясняешь код игрушечной уточке и сам находишь ошибку"
+      },
+      {
+        "letter": "В",
+        "text": "Так называют стажёра, который задаёт много вопросов"
+      },
+      {
+        "letter": "Г",
+        "text": "Название первой программы-антивируса"
+      }
+    ],
+    "answer": "Б",
+    "question": null,
+    "why": "Rubber Duck Debugging: объясняешь код уточке и сам находишь ошибку.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "2.5",
+    "code": "2.5",
+    "round": "R2",
+    "title": "Какие из этих фраз — классические «отмазки» разработчиков-мемы?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": "Верных может быть несколько — впишите все нужные буквы",
+    "options": [
+      {
+        "letter": "А",
+        "text": "«У меня локально всё работает!»"
+      },
+      {
+        "letter": "Б",
+        "text": "«Это не баг, это фича»"
+      },
+      {
+        "letter": "В",
+        "text": "«Костыль временный, потом отрефакторим»"
+      },
+      {
+        "letter": "Г",
+        "text": "«Заработало? Не трогай!»"
+      },
+      {
+        "letter": "Д",
+        "text": "«Я просто перезагрузил роутер, и всё починилось»"
+      }
+    ],
+    "answer": "А, Б, В, Г",
+    "question": null,
+    "why": "Верны А–Г (золотой фонд отмазок). Д про роутер — не из классики.",
+    "multi": true,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "2.6",
+    "code": "2.6",
+    "round": "R2",
+    "title": "Что означает «сделать MVP»?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Наградить лучшего сотрудника месяца"
+      },
+      {
+        "letter": "Б",
+        "text": "Выпустить минимально жизнеспособный продукт с базовыми функциями, чтобы проверить гипотезу"
+      },
+      {
+        "letter": "В",
+        "text": "Полностью переписать архитектуру с нуля"
+      },
+      {
+        "letter": "Г",
+        "text": "Провести ретроспективу за пиццей"
+      }
+    ],
+    "answer": "Б",
+    "question": null,
+    "why": "MVP = Minimum Viable Product: минимум функций, чтобы проверить гипотезу.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "2.7",
+    "code": "2.7",
+    "round": "R2",
+    "title": "Мем: горящая комната, собака в шляпе с кофе говорит «This is fine». Что это обычно значит?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "В проде катастрофа, но «всё нормально» / конец дня"
+      },
+      {
+        "letter": "Б",
+        "text": "Успешная компиляция с первого раза"
+      },
+      {
+        "letter": "В",
+        "text": "Ожидание конца 4-часового созвона"
+      },
+      {
+        "letter": "Г",
+        "text": "Правки заказчика за 5 минут до дедлайна"
+      }
+    ],
+    "answer": "А",
+    "question": null,
+    "why": "Мем «This is fine» — канон про катастрофу на проде при спокойном лице.",
+    "multi": false,
+    "timer": 45,
+    "image": "media/R2_7_qu.png",
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "2.8",
+    "code": "2.8",
+    "round": "R2",
+    "title": "Что изначально означало слово «баг» (bug) в истории вычислительной техники?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Вирус студентов MIT"
+      },
+      {
+        "letter": "Б",
+        "text": "Настоящего мотылька в реле Mark II (1947)"
+      },
+      {
+        "letter": "В",
+        "text": "Ошибку в перфокарте от мышей"
+      },
+      {
+        "letter": "Г",
+        "text": "Сбой от статики свитера инженера"
+      }
+    ],
+    "answer": "Б",
+    "question": null,
+    "why": "В 1947 в реле Mark II нашли настоящего мотылька (Грейс Хоппер).",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "2.9",
+    "code": "2.9",
+    "round": "R2",
+    "title": "Что означает код ошибки HTTP 418?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Доступ запрещён навсегда"
+      },
+      {
+        "letter": "Б",
+        "text": "Сервер устал и ушёл спать"
+      },
+      {
+        "letter": "В",
+        "text": "«Я — чайник» (I'm a teapot)"
+      },
+      {
+        "letter": "Г",
+        "text": "Слишком много запросов"
+      }
+    ],
+    "answer": "В",
+    "question": null,
+    "why": "HTTP 418 I'm a teapot — первоапрельская шутка протокола HTCPCP.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "2.10",
+    "code": "2.10",
+    "round": "R2",
+    "title": "Что исчезло с основного логотипа Альфа-Банка во время ребрендинга в 2019 году, из-за чего осталась только знаменитая подчёркнутая буква «А»?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Само название «Альфа-Банк» — чтобы дизайнерам не приходилось мельчить на иконках"
+      },
+      {
+        "letter": "Б",
+        "text": "Изображение красного быка, который символизировал мощь и процентные ставки"
+      },
+      {
+        "letter": "В",
+        "text": "Подпись главного бухгалтера, гарантирующая сохранность вкладов"
+      },
+      {
+        "letter": "Г",
+        "text": "Значок рубля, чтобы не смущать вкладчиков во время волатильности курса"
+      }
+    ],
+    "answer": "А",
+    "question": null,
+    "why": "В 2019 с логотипа убрали название «Альфа-Банк», осталась подчёркнутая «А».",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "2.11",
+    "code": "2.11",
+    "round": "R2",
+    "title": "Помимо банков, страхования («АльфаСтрахование») и инвестиций («Альфа-Капитал»), консорциум «Альфа-Групп» имеет крупные доли в самых неожиданных сферах. Какой из этих «повседневных» бизнесов НЕ относится к активам группы?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Сеть шаурмичных «Альфа-Кебаб» с кэшбэком на соус и доставкой за 15 минут"
+      },
+      {
+        "letter": "Б",
+        "text": "Продуктовый ритейл X5 Group («Пятёрочка» и «Перекрёсток»)"
+      },
+      {
+        "letter": "В",
+        "text": "Коммунальный оператор «Росводоканал»"
+      },
+      {
+        "letter": "Г",
+        "text": "Производитель минеральной воды IDS Borjomi («Боржоми» и «Святой источник»)"
+      }
+    ],
+    "answer": "А",
+    "question": null,
+    "why": "«Альфа-Кебаб» — выдумка. X5, Росводоканал, Borjomi — в контуре интересов группы.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "info",
+    "id": "r2-answers-intro",
+    "code": null,
+    "round": "Раунд 2",
+    "title": "Проверяем ответы",
+    "subtitle": null,
+    "meta": null,
+    "body": "Бланки сданы.\nСейчас коротко пройдём правильные ответы.",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "2.1-ans",
+    "code": "2.1",
+    "round": "R2",
+    "title": "Ответ 2.1",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Б",
+    "question": "Почему, согласно главному неписаному правилу ИТ-индустрии, категорически запрещено выкатывать релиз в пятницу вечером?",
+    "why": "Классика ИТ: пятничный деплой — команда чинит прод вместо выходных.",
+    "multi": false,
+    "timer": null,
+    "image": "media/R2_1_answer.jpg",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "2.2-ans",
+    "code": "2.2",
+    "round": "R2",
+    "title": "Ответ 2.2",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "В",
+    "question": "Что в философии Agile означает термин «Bus factor» (фактор автобуса)?",
+    "why": "Bus factor — сколько людей должны «выпасть», чтобы проект встал из‑за знаний в одной голове.",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "2.3-ans",
+    "code": "2.3",
+    "round": "R2",
+    "title": "Ответ 2.3",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Б",
+    "question": "Что такое «галлюцинации» у больших языковых моделей (LLM)?",
+    "why": "Галлюцинации LLM — уверенный, правдоподобный, но выдуманный ответ.",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "2.4-ans",
+    "code": "2.4",
+    "round": "R2",
+    "title": "Ответ 2.4",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Б",
+    "question": "Откуда пошло выражение «резиновая уточка» (Rubber Duck Debugging)?",
+    "why": "Rubber Duck Debugging: объясняешь код уточке и сам находишь ошибку.",
+    "multi": false,
+    "timer": null,
+    "image": "media/R2_4.png",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "2.5-ans",
+    "code": "2.5",
+    "round": "R2",
+    "title": "Ответ 2.5",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "А, Б, В, Г",
+    "question": "Какие из этих фраз — классические «отмазки» разработчиков-мемы?",
+    "why": "Верны А–Г (золотой фонд отмазок). Д про роутер — не из классики.",
+    "multi": false,
+    "timer": null,
+    "image": "media/R2_5.png",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "2.6-ans",
+    "code": "2.6",
+    "round": "R2",
+    "title": "Ответ 2.6",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Б",
+    "question": "Что означает «сделать MVP»?",
+    "why": "MVP = Minimum Viable Product: минимум функций, чтобы проверить гипотезу.",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "2.7-ans",
+    "code": "2.7",
+    "round": "R2",
+    "title": "Ответ 2.7",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "А",
+    "question": "Мем: горящая комната, собака в шляпе с кофе говорит «This is fine». Что это обычно значит?",
+    "why": "Мем «This is fine» — канон про катастрофу на проде при спокойном лице.",
+    "multi": false,
+    "timer": null,
+    "image": "media/R2_7_answer.png",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "2.8-ans",
+    "code": "2.8",
+    "round": "R2",
+    "title": "Ответ 2.8",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Б",
+    "question": "Что изначально означало слово «баг» (bug) в истории вычислительной техники?",
+    "why": "В 1947 в реле Mark II нашли настоящего мотылька (Грейс Хоппер).",
+    "multi": false,
+    "timer": null,
+    "image": "media/R2_8.png",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "2.9-ans",
+    "code": "2.9",
+    "round": "R2",
+    "title": "Ответ 2.9",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "В",
+    "question": "Что означает код ошибки HTTP 418?",
+    "why": "HTTP 418 I'm a teapot — первоапрельская шутка протокола HTCPCP.",
+    "multi": false,
+    "timer": null,
+    "image": "media/R2_9.png",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "2.10-ans",
+    "code": "2.10",
+    "round": "R2",
+    "title": "Ответ 2.10",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "А",
+    "question": "Что исчезло с основного логотипа Альфа-Банка во время ребрендинга в 2019 году, из-за чего осталась только знаменитая подчёркнутая буква «А»?",
+    "why": "В 2019 с логотипа убрали название «Альфа-Банк», осталась подчёркнутая «А».",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "2.11-ans",
+    "code": "2.11",
+    "round": "R2",
+    "title": "Ответ 2.11",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "А",
+    "question": "Помимо банков, страхования («АльфаСтрахование») и инвестиций («Альфа-Капитал»), консорциум «Альфа-Групп» имеет крупные доли в самых неожиданных сферах. Какой из этих «повседневных» бизнесов НЕ относится к активам группы?",
+    "why": "«Альфа-Кебаб» — выдумка. X5, Росводоканал, Borjomi — в контуре интересов группы.",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "round-end",
+    "id": "r2-end",
+    "code": null,
+    "round": "Раунд 2",
+    "title": "Конец раунда 2",
+    "subtitle": "Сдаём бланки · помощник считает",
+    "meta": "Дальше — ответы / следующий блок",
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "round",
+    "id": "r3-title",
+    "code": null,
+    "round": "Раунд 3",
+    "title": "Кино · мемы · игры",
+    "subtitle": "Средний уровень · 10 вопросов",
+    "meta": "~12–15 минут",
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "3.1",
+    "code": "3.1",
+    "round": "R3",
+    "title": "Что говорит Боромир в сцене-меме «Нельзя просто так взять и…»?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "…уничтожить Кольцо"
+      },
+      {
+        "letter": "Б",
+        "text": "…войти в Мордор"
+      },
+      {
+        "letter": "В",
+        "text": "…довериться эльфу"
+      },
+      {
+        "letter": "Г",
+        "text": "…собрать совет"
+      }
+    ],
+    "answer": "Б",
+    "question": null,
+    "why": "Оригинал: «One does not simply walk into Mordor».",
+    "multi": false,
+    "timer": 45,
+    "image": "media/R2_1_qu.png",
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "3.2",
+    "code": "3.2",
+    "round": "R3",
+    "title": "Какой культовый мем из «Гарри Поттера» описывает ситуацию, когда кто-то старается изо всех сил, но награда в последний момент достается другому?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "«Дамблдор абсолютно спокойно спросил»"
+      },
+      {
+        "letter": "Б",
+        "text": "Рон Уизли со сломанной палочкой, извергающей слизней"
+      },
+      {
+        "letter": "В",
+        "text": "Добби, которому подарили носок"
+      },
+      {
+        "letter": "Г",
+        "text": "«100 очков Гриффиндору!» в самый последний момент банкета, когда Слизерин уже празднует победу"
+      }
+    ],
+    "answer": "Г",
+    "question": null,
+    "why": "«100 очков Гриффиндору!» — Слизерин уже праздновал, награду отдали в последний момент.",
+    "multi": false,
+    "timer": 45,
+    "image": "media/R3_2_qu.png",
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "3.3",
+    "code": "3.3",
+    "round": "R3",
+    "title": "Что на самом деле означают зелёные падающие символы в заставке «Матрицы»?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Двоичный код Linux"
+      },
+      {
+        "letter": "Б",
+        "text": "Рецепты суши из японской кулинарной книги (отзеркаленные)"
+      },
+      {
+        "letter": "В",
+        "text": "Случайные иероглифы художника"
+      },
+      {
+        "letter": "Г",
+        "text": "Секретный шифр создателей"
+      }
+    ],
+    "answer": "Б",
+    "question": null,
+    "why": "Зелёный код «Матрицы» — отсканированные рецепты суши (Саймон Уайтли).",
+    "multi": false,
+    "timer": 45,
+    "image": "media/R3_3_qu.gif",
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "3.4",
+    "code": "3.4",
+    "round": "R3",
+    "title": "Какую сцену в «Тёмном рыцаре» Хит Леджер полностью сымпровизировал?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Допрос в участке"
+      },
+      {
+        "letter": "Б",
+        "text": "Монолог про шрамы"
+      },
+      {
+        "letter": "В",
+        "text": "Взрыв больницы + пауза с детонатором"
+      },
+      {
+        "letter": "Г",
+        "text": "Ограбление банка"
+      }
+    ],
+    "answer": "В",
+    "question": null,
+    "why": "Импровизация Хита Леджера: пауза с детонатором при задержке взрыва больницы.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "3.5",
+    "code": "3.5",
+    "round": "R3",
+    "title": "Какое слово нужно было произнести по-эльфийски, чтобы открыть врата Мории во «Властелине колец»?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Друг (Меллон)"
+      },
+      {
+        "letter": "Б",
+        "text": "Любовь (Мелет)"
+      },
+      {
+        "letter": "В",
+        "text": "Надежда (Эстель)"
+      },
+      {
+        "letter": "Г",
+        "text": "Пожалуйста (Мекин)"
+      }
+    ],
+    "answer": "А",
+    "question": null,
+    "why": "Скажи «друг» (Меллон) — и войди.",
+    "multi": false,
+    "timer": 45,
+    "image": "media/R3_5_qu.png",
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "3.6",
+    "code": "3.6",
+    "round": "R3",
+    "title": "Какие факты о съёмках «Властелина колец» — правда?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": "Верных может быть несколько — впишите все нужные буквы",
+    "options": [
+      {
+        "letter": "А",
+        "text": "Вигго Мортенсен сломал пальцы, пнув шлем — дубль вошёл в фильм"
+      },
+      {
+        "letter": "Б",
+        "text": "Шон Бин поднимался в горы пешком в костюме (боялся вертолёта)"
+      },
+      {
+        "letter": "В",
+        "text": "Орландо Блум изначально пробовался на роль Фродо"
+      },
+      {
+        "letter": "Г",
+        "text": "Иэн Маккеллен ударился головой о балку в доме Бильбо — оставили"
+      }
+    ],
+    "answer": "А, Б, Г",
+    "question": null,
+    "why": "Верны А, Б, Г. В неверно: Блум пробовался на Фарамира, не на Фродо.",
+    "multi": true,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "3.7",
+    "code": "3.7",
+    "round": "R3",
+    "title": "Что такое «пасхалка» (Easter Egg) в играх и кино?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Секретное сообщение / отсылка / скрытый объект от авторов"
+      },
+      {
+        "letter": "Б",
+        "text": "Критическая ошибка сохранения"
+      },
+      {
+        "letter": "В",
+        "text": "Бонус за предзаказ"
+      },
+      {
+        "letter": "Г",
+        "text": "Главный злодей оказывается другом"
+      }
+    ],
+    "answer": "А",
+    "question": null,
+    "why": "Пасхалка — скрытая отсылка/объект от авторов для внимательных.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "3.8",
+    "code": "3.8",
+    "round": "R3",
+    "title": "Какие из этих забавных деталей и пасхалок действительно есть в фильмах «Звездные войны»?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": "Верных может быть несколько — впишите все нужные буквы",
+    "options": [
+      {
+        "letter": "А",
+        "text": "Чубакка на самом деле говорит на искаженном польском языке"
+      },
+      {
+        "letter": "Б",
+        "text": "В фильме 1977 года один из штурмовиков случайно ударяется головой о дверной косяк — ляп оставили в фильме"
+      },
+      {
+        "letter": "В",
+        "text": "Во время съемок битв Юэн Макгрегор постоянно изображал ртом звук «вж-ж-ж» светового меча"
+      },
+      {
+        "letter": "Г",
+        "text": "В «Скрытой угрозе» Квай-Гон Джинн использует в качестве коммуникатора перекрашенную женскую бритву Gillette"
+      }
+    ],
+    "answer": "Б, В, Г",
+    "question": null,
+    "why": "Верны Б, В, Г. Рев Чубакки — микс животных, не польский.",
+    "multi": true,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "3.9",
+    "code": "3.9",
+    "round": "R3",
+    "title": "Кто такой мемный «сын маминой подруги»?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Успешный сверстник, который «уже всё успел»"
+      },
+      {
+        "letter": "Б",
+        "text": "Кот в очках с газетой"
+      },
+      {
+        "letter": "В",
+        "text": "Грустный Киану на скамейке"
+      },
+      {
+        "letter": "Г",
+        "text": "Два Человека-паука пальцами друг на друга"
+      }
+    ],
+    "answer": "А",
+    "question": null,
+    "why": "«Сын маминой подруги» — гиперуспешный сверстник из мемов.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "3.10",
+    "code": "3.10",
+    "round": "R3",
+    "title": "Какие из этих фактов о съемках фильмов о «Гарри Поттере» являются правдой?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": "Верных может быть несколько — впишите все нужные буквы",
+    "options": [
+      {
+        "letter": "А",
+        "text": "В первом фильме на потолке Большого зала висели настоящие горящие свечи на нитках, пока одна не упала"
+      },
+      {
+        "letter": "Б",
+        "text": "Руперт Гринт прошел кастинг, отправив видео, где он читает рэп о том, как хочет получить роль Рона"
+      },
+      {
+        "letter": "В",
+        "text": "Алан Рикман с самого начала знал финал истории Снейпа — Роулинг рассказала ему секрет заранее"
+      },
+      {
+        "letter": "Г",
+        "text": "Дэниел Рэдклифф сломал около 80 волшебных палочек, используя их как барабанные палочки"
+      }
+    ],
+    "answer": "А, Б, В, Г",
+    "question": null,
+    "why": "Все четыре факта со съёмок поттериааны — правда.",
+    "multi": true,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "info",
+    "id": "r3-answers-intro",
+    "code": null,
+    "round": "Раунд 3",
+    "title": "Проверяем ответы",
+    "subtitle": null,
+    "meta": null,
+    "body": "Бланки сданы.\nСейчас коротко пройдём правильные ответы.",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "3.1-ans",
+    "code": "3.1",
+    "round": "R3",
+    "title": "Ответ 3.1",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Б",
+    "question": "Что говорит Боромир в сцене-меме «Нельзя просто так взять и…»?",
+    "why": "Оригинал: «One does not simply walk into Mordor».",
+    "multi": false,
+    "timer": null,
+    "image": "media/R3_1.png",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "3.2-ans",
+    "code": "3.2",
+    "round": "R3",
+    "title": "Ответ 3.2",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Г",
+    "question": "Какой культовый мем из «Гарри Поттера» описывает ситуацию, когда кто-то старается изо всех сил, но награда в последний момент достается другому?",
+    "why": "«100 очков Гриффиндору!» — Слизерин уже праздновал, награду отдали в последний момент.",
+    "multi": false,
+    "timer": null,
+    "image": "media/R3_2_answer.png",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "3.3-ans",
+    "code": "3.3",
+    "round": "R3",
+    "title": "Ответ 3.3",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Б",
+    "question": "Что на самом деле означают зелёные падающие символы в заставке «Матрицы»?",
+    "why": "Зелёный код «Матрицы» — отсканированные рецепты суши (Саймон Уайтли).",
+    "multi": false,
+    "timer": null,
+    "image": "media/R3_3_answer.png",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "3.4-ans",
+    "code": "3.4",
+    "round": "R3",
+    "title": "Ответ 3.4",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "В",
+    "question": "Какую сцену в «Тёмном рыцаре» Хит Леджер полностью сымпровизировал?",
+    "why": "Импровизация Хита Леджера: пауза с детонатором при задержке взрыва больницы.",
+    "multi": false,
+    "timer": null,
+    "image": "media/R3_4.gif",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "3.5-ans",
+    "code": "3.5",
+    "round": "R3",
+    "title": "Ответ 3.5",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "А",
+    "question": "Какое слово нужно было произнести по-эльфийски, чтобы открыть врата Мории во «Властелине колец»?",
+    "why": "Скажи «друг» (Меллон) — и войди.",
+    "multi": false,
+    "timer": null,
+    "image": "media/R3_5_answer.gif",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "3.6-ans",
+    "code": "3.6",
+    "round": "R3",
+    "title": "Ответ 3.6",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "А, Б, Г",
+    "question": "Какие факты о съёмках «Властелина колец» — правда?",
+    "why": "Верны А, Б, Г. В неверно: Блум пробовался на Фарамира, не на Фродо.",
+    "multi": false,
+    "timer": null,
+    "image": [
+      "media/R3_6_2.gif",
+      "media/R3_6.gif"
+    ],
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "3.7-ans",
+    "code": "3.7",
+    "round": "R3",
+    "title": "Ответ 3.7",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "А",
+    "question": "Что такое «пасхалка» (Easter Egg) в играх и кино?",
+    "why": "Пасхалка — скрытая отсылка/объект от авторов для внимательных.",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "3.8-ans",
+    "code": "3.8",
+    "round": "R3",
+    "title": "Ответ 3.8",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Б, В, Г",
+    "question": "Какие из этих забавных деталей и пасхалок действительно есть в фильмах «Звездные войны»?",
+    "why": "Верны Б, В, Г. Рев Чубакки — микс животных, не польский.",
+    "multi": false,
+    "timer": null,
+    "image": [
+      "media/R3_8.gif",
+      "media/R3_8_2.jpg"
+    ],
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "3.9-ans",
+    "code": "3.9",
+    "round": "R3",
+    "title": "Ответ 3.9",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "А",
+    "question": "Кто такой мемный «сын маминой подруги»?",
+    "why": "«Сын маминой подруги» — гиперуспешный сверстник из мемов.",
+    "multi": false,
+    "timer": null,
+    "image": "media/R3_9.png",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "3.10-ans",
+    "code": "3.10",
+    "round": "R3",
+    "title": "Ответ 3.10",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "А, Б, В, Г",
+    "question": "Какие из этих фактов о съемках фильмов о «Гарри Поттере» являются правдой?",
+    "why": "Все четыре факта со съёмок поттериааны — правда.",
+    "multi": false,
+    "timer": null,
+    "image": "media/R3_10.png",
+    "items": null
+  },
+  {
+    "type": "round-end",
+    "id": "r3-end",
+    "code": null,
+    "round": "Раунд 3",
+    "title": "Конец раунда 3",
+    "subtitle": "Сдаём бланки · помощник считает",
+    "meta": "Дальше — ответы / следующий блок",
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "info",
+    "id": "mid-score",
+    "code": null,
+    "round": null,
+    "title": "Промежуточный итог",
+    "subtitle": null,
+    "meta": null,
+    "body": "Тройка лидеров / «плотно».\nПолную таблицу в зале не зачитываем.\nПомощник смотрит сводную.",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "round",
+    "id": "r4-title",
+    "code": null,
+    "round": "Раунд 4",
+    "title": "Логика",
+    "subtitle": "Короткие загадки · 8 вопросов",
+    "meta": "~12–15 минут · таймер ~45 сек",
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "4.1",
+    "code": "4.1",
+    "round": "R4",
+    "title": "10 чёрных и 10 белых патч-кордов вперемешку, света нет. Сколько вытащить вслепую, чтобы гарантированно получить два одного цвета?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "2"
+      },
+      {
+        "letter": "Б",
+        "text": "3"
+      },
+      {
+        "letter": "В",
+        "text": "11"
+      },
+      {
+        "letter": "Г",
+        "text": "12"
+      }
+    ],
+    "answer": "Б",
+    "question": null,
+    "why": "Принцип Дирихле: худший случай — 2 разных цвета, третий совпадёт → 3.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "4.2",
+    "code": "4.2",
+    "round": "R4",
+    "title": "3 кружки: пустая, полная, наполовину. Выпили одну. Сколько кружек осталось на столе?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "2"
+      },
+      {
+        "letter": "Б",
+        "text": "Ни одной"
+      },
+      {
+        "letter": "В",
+        "text": "1,5"
+      },
+      {
+        "letter": "Г",
+        "text": "3"
+      }
+    ],
+    "answer": "Г",
+    "question": null,
+    "why": "Выпили кофе, кружки остались на столе → 3.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "4.3",
+    "code": "4.3",
+    "round": "R4",
+    "title": "Улитка: стена 10 м, +3 м днём, −2 м ночью. На какой день впервые на крыше?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "10"
+      },
+      {
+        "letter": "Б",
+        "text": "8"
+      },
+      {
+        "letter": "В",
+        "text": "9"
+      },
+      {
+        "letter": "Г",
+        "text": "7"
+      }
+    ],
+    "answer": "Б",
+    "question": null,
+    "why": "За 7 дней +1 м/день = 7 м; на 8-й день +3 → 10 м, ночью уже не сползает.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "4.4",
+    "code": "4.4",
+    "round": "R4",
+    "title": "Два программиста сыграли 5 партий. Каждый выиграл по 5 раз. Ничьих не было. Как?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Поддавки"
+      },
+      {
+        "letter": "Б",
+        "text": "Играли не друг с другом"
+      },
+      {
+        "letter": "В",
+        "text": "Нейросеть"
+      },
+      {
+        "letter": "Г",
+        "text": "2 на 2"
+      }
+    ],
+    "answer": "Б",
+    "question": null,
+    "why": "Играли не друг с другом, а с разными соперниками.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "4.5",
+    "code": "4.5",
+    "round": "R4",
+    "title": "Продолжите: О, Д, Т, Ч, П, Ш, …",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "С, В, Д"
+      },
+      {
+        "letter": "Б",
+        "text": "К, Л, М"
+      },
+      {
+        "letter": "В",
+        "text": "Ъ, Ы, Ь"
+      },
+      {
+        "letter": "Г",
+        "text": "А, Б, В"
+      }
+    ],
+    "answer": "А",
+    "question": null,
+    "why": "Первые буквы числительных: Один…Шесть, далее Семь, Восемь, Девять.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "4.6",
+    "code": "4.6",
+    "round": "R4",
+    "title": "Что тяжелее: килограмм кода или килограмм документации?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Одинаково, ведь и то, и другое в итоге перепишут с нуля"
+      },
+      {
+        "letter": "Б",
+        "text": "Документация, потому что её никто не может поднять и прочитать"
+      },
+      {
+        "letter": "В",
+        "text": "Код, если в нём есть костыли с 2014 года и пара гигабайт node_modules"
+      },
+      {
+        "letter": "Г",
+        "text": "Документация, ведь она не существует — а с пустотой на душе всегда тяжелее"
+      }
+    ],
+    "answer": "А",
+    "question": null,
+    "why": "Килограмм = килограмм; и то и другое всё равно перепишут.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "4.7",
+    "code": "4.7",
+    "round": "R4",
+    "title": "Если все программисты в команде любят кофе, а Мария не любит кофе — Мария программист?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Невозможно определить, пока не упадёт прод в пятницу вечером"
+      },
+      {
+        "letter": "Б",
+        "text": "Да, просто в её кофе 90% коньяка и 10% слёз тестировщика"
+      },
+      {
+        "letter": "В",
+        "text": "Да, просто она бэкендер и вливает кофеин напрямую через капельницу"
+      },
+      {
+        "letter": "Г",
+        "text": "Нет, ей уже не помогает даже эспрессо"
+      }
+    ],
+    "answer": "Г",
+    "question": null,
+    "why": "Не любит кофе → по посылке не программист (шутка по форме силлогизма).",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "4.8",
+    "code": "4.8",
+    "round": "R4",
+    "title": "Что можно приготовить, но нельзя съесть?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Утренний кофе"
+      },
+      {
+        "letter": "Б",
+        "text": "Уроки или домашнее задание"
+      },
+      {
+        "letter": "В",
+        "text": "Бизнес-ланч"
+      },
+      {
+        "letter": "Г",
+        "text": "План захвата мира"
+      }
+    ],
+    "answer": "Б",
+    "question": null,
+    "why": "Приготовить можно уроки / домашнее задание — съесть нельзя.",
+    "multi": false,
+    "timer": 45,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "info",
+    "id": "r4-answers-intro",
+    "code": null,
+    "round": "Раунд 4",
+    "title": "Проверяем ответы",
+    "subtitle": null,
+    "meta": null,
+    "body": "Бланки сданы.\nСейчас коротко пройдём правильные ответы.",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "4.1-ans",
+    "code": "4.1",
+    "round": "R4",
+    "title": "Ответ 4.1",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Б",
+    "question": "10 чёрных и 10 белых патч-кордов вперемешку, света нет. Сколько вытащить вслепую, чтобы гарантированно получить два одного цвета?",
+    "why": "Принцип Дирихле: худший случай — 2 разных цвета, третий совпадёт → 3.",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "4.2-ans",
+    "code": "4.2",
+    "round": "R4",
+    "title": "Ответ 4.2",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Г",
+    "question": "3 кружки: пустая, полная, наполовину. Выпили одну. Сколько кружек осталось на столе?",
+    "why": "Выпили кофе, кружки остались на столе → 3.",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "4.3-ans",
+    "code": "4.3",
+    "round": "R4",
+    "title": "Ответ 4.3",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Б",
+    "question": "Улитка: стена 10 м, +3 м днём, −2 м ночью. На какой день впервые на крыше?",
+    "why": "За 7 дней +1 м/день = 7 м; на 8-й день +3 → 10 м, ночью уже не сползает.",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "4.4-ans",
+    "code": "4.4",
+    "round": "R4",
+    "title": "Ответ 4.4",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Б",
+    "question": "Два программиста сыграли 5 партий. Каждый выиграл по 5 раз. Ничьих не было. Как?",
+    "why": "Играли не друг с другом, а с разными соперниками.",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "4.5-ans",
+    "code": "4.5",
+    "round": "R4",
+    "title": "Ответ 4.5",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "А",
+    "question": "Продолжите: О, Д, Т, Ч, П, Ш, …",
+    "why": "Первые буквы числительных: Один…Шесть, далее Семь, Восемь, Девять.",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "4.6-ans",
+    "code": "4.6",
+    "round": "R4",
+    "title": "Ответ 4.6",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "А",
+    "question": "Что тяжелее: килограмм кода или килограмм документации?",
+    "why": "Килограмм = килограмм; и то и другое всё равно перепишут.",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "4.7-ans",
+    "code": "4.7",
+    "round": "R4",
+    "title": "Ответ 4.7",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Г",
+    "question": "Если все программисты в команде любят кофе, а Мария не любит кофе — Мария программист?",
+    "why": "Не любит кофе → по посылке не программист (шутка по форме силлогизма).",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "4.8-ans",
+    "code": "4.8",
+    "round": "R4",
+    "title": "Ответ 4.8",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Б",
+    "question": "Что можно приготовить, но нельзя съесть?",
+    "why": "Приготовить можно уроки / домашнее задание — съесть нельзя.",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "round-end",
+    "id": "r4-end",
+    "code": null,
+    "round": "Раунд 4",
+    "title": "Конец раунда 4",
+    "subtitle": "Сдаём бланки · помощник считает",
+    "meta": "Дальше — ответы / следующий блок",
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "round",
+    "id": "r5-title",
+    "code": null,
+    "round": "Раунд 5",
+    "title": "Ставка",
+    "subtitle": "Банк 5 · ставка 1 / 2 / 3 · верно + · неверно −",
+    "meta": "~10 минут · нельзя больше банка и больше 3",
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "info",
+    "id": "r5-rules",
+    "code": null,
+    "round": null,
+    "title": "Как играем ставку",
+    "subtitle": null,
+    "meta": null,
+    "body": "У команды банк 5 очков.\nПеред каждым вопросом — ставка 1, 2 или 3.\nВерно: +ставка. Неверно: −ставка.\nСтавить больше текущего банка нельзя.",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "5.1",
+    "code": "5.1",
+    "round": "R5",
+    "title": "Кого в Швейцарии нельзя держать в квартире в одиночестве (только парой)?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Морских свинок"
+      },
+      {
+        "letter": "Б",
+        "text": "Золотых рыбок"
+      },
+      {
+        "letter": "В",
+        "text": "Тарантулов"
+      },
+      {
+        "letter": "Г",
+        "text": "Кактусы"
+      }
+    ],
+    "answer": "А",
+    "question": null,
+    "why": "В Швейцарии морских свинок нельзя держать в одиночестве — только парой.",
+    "multi": false,
+    "timer": 45,
+    "image": "media/R5_1_qu.png",
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "5.2",
+    "code": "5.2",
+    "round": "R5",
+    "title": "Какую должность учредили в Айдиллуайлде (Калифорния) вместо человеческого мэра?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Мэр — золотистый ретривер Макс"
+      },
+      {
+        "letter": "Б",
+        "text": "Старый дуб"
+      },
+      {
+        "letter": "В",
+        "text": "Генератор случайных чисел"
+      },
+      {
+        "letter": "Г",
+        "text": "Кот за еду"
+      }
+    ],
+    "answer": "А",
+    "question": null,
+    "why": "В Айдиллуайлде пост мэра занимает золотистый ретривер Макс.",
+    "multi": false,
+    "timer": 45,
+    "image": "media/R5_2_qu.png",
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "5.3",
+    "code": "5.3",
+    "round": "R5",
+    "title": "Какого звука ТОЧНО НЕТ на Золотой пластинке «Вояджера»?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Поцелуй"
+      },
+      {
+        "letter": "Б",
+        "text": "Плач младенца"
+      },
+      {
+        "letter": "В",
+        "text": "Смыв унитаза"
+      },
+      {
+        "letter": "Г",
+        "text": "Шум трактора"
+      }
+    ],
+    "answer": "В",
+    "question": null,
+    "why": "На пластинке «Вояджера» нет звука смыва унитаза (его обсуждали, но не записали).",
+    "multi": false,
+    "timer": 45,
+    "image": "media/R5_3.png",
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "5.4",
+    "code": "5.4",
+    "round": "R5",
+    "title": "Какой абсурдный рекорд Гиннесса у жителя США?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Арбузы головой"
+      },
+      {
+        "letter": "Б",
+        "text": "Газонокосилка на подбородке"
+      },
+      {
+        "letter": "В",
+        "text": "Громкий чих в библиотеке"
+      },
+      {
+        "letter": "Г",
+        "text": "Сырой лук в костюме Бэтмена"
+      }
+    ],
+    "answer": "Б",
+    "question": null,
+    "why": "Рекорд Гиннесса: газонокосилка на подбородке (Эшрита Фурман).",
+    "multi": false,
+    "timer": 45,
+    "image": "media/R5_4_qu.png",
+    "items": null
+  },
+  {
+    "type": "question",
+    "id": "5.5",
+    "code": "5.5",
+    "round": "R5",
+    "title": "Чемпионат в Брисбене в День Австралии — в чём соревнуются?",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": [
+      {
+        "letter": "А",
+        "text": "Бег в ластах"
+      },
+      {
+        "letter": "Б",
+        "text": "Тараканьи бега"
+      },
+      {
+        "letter": "В",
+        "text": "Метание резиновых кенгуру"
+      },
+      {
+        "letter": "Г",
+        "text": "Стоять в желе на одной ноге"
+      }
+    ],
+    "answer": "Б",
+    "question": null,
+    "why": "Брисбенские тараканьи бега в День Австралии.",
+    "multi": false,
+    "timer": 45,
+    "image": "media/R5_5_qu.png",
+    "items": null
+  },
+  {
+    "type": "info",
+    "id": "r5-answers-intro",
+    "code": null,
+    "round": "Раунд 5",
+    "title": "Проверяем ответы",
+    "subtitle": null,
+    "meta": null,
+    "body": "Бланки сданы.\nСейчас коротко пройдём правильные ответы.",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "5.1-ans",
+    "code": "5.1",
+    "round": "R5",
+    "title": "Ответ 5.1",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "А",
+    "question": "Кого в Швейцарии нельзя держать в квартире в одиночестве (только парой)?",
+    "why": "В Швейцарии морских свинок нельзя держать в одиночестве — только парой.",
+    "multi": false,
+    "timer": null,
+    "image": "media/R5_1_answer.png",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "5.2-ans",
+    "code": "5.2",
+    "round": "R5",
+    "title": "Ответ 5.2",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "А",
+    "question": "Какую должность учредили в Айдиллуайлде (Калифорния) вместо человеческого мэра?",
+    "why": "В Айдиллуайлде пост мэра занимает золотистый ретривер Макс.",
+    "multi": false,
+    "timer": null,
+    "image": "media/R5_2_answer.png",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "5.3-ans",
+    "code": "5.3",
+    "round": "R5",
+    "title": "Ответ 5.3",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "В",
+    "question": "Какого звука ТОЧНО НЕТ на Золотой пластинке «Вояджера»?",
+    "why": "На пластинке «Вояджера» нет звука смыва унитаза (его обсуждали, но не записали).",
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "5.4-ans",
+    "code": "5.4",
+    "round": "R5",
+    "title": "Ответ 5.4",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Б",
+    "question": "Какой абсурдный рекорд Гиннесса у жителя США?",
+    "why": "Рекорд Гиннесса: газонокосилка на подбородке (Эшрита Фурман).",
+    "multi": false,
+    "timer": null,
+    "image": "media/R5_4_answer.png",
+    "items": null
+  },
+  {
+    "type": "answer",
+    "id": "5.5-ans",
+    "code": "5.5",
+    "round": "R5",
+    "title": "Ответ 5.5",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": "Б",
+    "question": "Чемпионат в Брисбене в День Австралии — в чём соревнуются?",
+    "why": "Брисбенские тараканьи бега в День Австралии.",
+    "multi": false,
+    "timer": null,
+    "image": [
+      "media/R5_5_answer.png",
+      "media/R5_5_answer2.png"
+    ],
+    "items": null
+  },
+  {
+    "type": "round-end",
+    "id": "r5-end",
+    "code": null,
+    "round": "Раунд 5",
+    "title": "Конец раунда 5",
+    "subtitle": "Сдаём бланки · помощник считает",
+    "meta": "Дальше — ответы / следующий блок",
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "round",
+    "id": "station",
+    "code": null,
+    "round": "Станция",
+    "title": "Спасаем проект",
+    "subtitle": "ИС для сотрудников банка · релиз послезавтра 18:00 · зона риска по времени",
+    "meta": "100 баллов (= трудозатраты) на P1/P2/P3 · питч 45 сек · оценка ведущим по духу",
+    "body": null,
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "info",
+    "id": "station-brief",
+    "code": null,
+    "round": null,
+    "title": "Кейс",
+    "subtitle": null,
+    "meta": null,
+    "body": "В релиз сразу: ИИ-подсказки, новый дизайн вкладок, 3 роли.\nПеренос нельзя — через 2 дня мораторий.\n\nP1 Инфраструктура — тестовые стенды недоступны\nP2 Качество подсказок — ~1 из 8 нерелевантна, люди не перепроверяют\nP3 Люди — единственный тестировщик заболел",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "info",
+    "id": "station-task",
+    "code": null,
+    "round": null,
+    "title": "Задание столам",
+    "subtitle": null,
+    "meta": null,
+    "body": "Разделите 100 баллов (это трудозатраты) между P1 / P2 / P3.\nНа каждую проблему: сколько баллов · что первым делом · кто · когда.\nПитч 45 секунд — как ваша команда справится.\nОценивает ведущий по духу.",
+    "note": null,
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "title",
+    "id": "closing",
+    "code": null,
+    "round": null,
+    "title": "Итоги",
+    "subtitle": "Сводная таблица у помощника\nСчитаем очки · готовим места и номинации",
+    "meta": null,
+    "body": null,
+    "note": "Дальше — награждение",
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  },
+  {
+    "type": "awards",
+    "id": "awards",
+    "code": null,
+    "round": null,
+    "title": "Победители",
+    "subtitle": null,
+    "meta": null,
+    "body": null,
+    "note": "Призы: места 1–3 + три номинации · аплодисменты!",
+    "options": null,
+    "answer": null,
+    "question": null,
+    "why": null,
+    "multi": false,
+    "timer": null,
+    "image": null,
+    "items": null
+  }
+]
