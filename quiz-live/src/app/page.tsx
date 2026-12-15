@@ -95,10 +95,24 @@ export default function HomePage() {
           <button type="button" className={tab === "create" ? "" : "secondary"} onClick={() => setTab("create")}>
             Создать комнату
           </button>
-          <a href="/display" className="secondary" style={{ padding: "12px 16px", borderRadius: 12, textDecoration: "none", border: "1px solid var(--line)", color: "var(--text)", background: "var(--panel)", fontWeight: 800 }}>
-            Зал / проектор
-          </a>
         </div>
+
+        <a
+          href="/display"
+          style={{
+            display: "block",
+            textAlign: "center",
+            padding: "14px 16px",
+            borderRadius: 12,
+            textDecoration: "none",
+            border: "1px solid var(--accent2)",
+            color: "var(--text)",
+            background: "rgba(94, 200, 192, 0.12)",
+            fontWeight: 800,
+          }}
+        >
+          Открыть экран на проектор (зал)
+        </a>
 
         {tab === "join" && (
           <div className="stack">

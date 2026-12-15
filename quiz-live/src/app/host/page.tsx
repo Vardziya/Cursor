@@ -181,9 +181,8 @@ function HostInner() {
             <div className="kicker">Ведущий / помощник · {code}</div>
             <h1 style={{ fontSize: 26 }}>{state?.title}</h1>
             <p className="muted" style={{ margin: 0 }}>
-              Пульт — только на ноутбуке (тут ключи). На проектор открой{" "}
-              <a href={`/display?code=${encodeURIComponent(code)}`}>/display?code={code}</a>.
-              После «Закрыть и проверить» ответ виден столам и на зале.
+              Пульт — только на ноутбуке (тут ключи). После «Закрыть и проверить»
+              ответ виден столам и на зале.
             </p>
           </div>
           <div style={{ textAlign: "right" }}>
@@ -192,6 +191,37 @@ function HostInner() {
             </div>
             <button type="button" className="secondary" onClick={() => setBgMuted((v) => !v)}>
               {bgMuted ? "Фон: выкл" : "Фон: вкл"}
+            </button>
+          </div>
+        </div>
+
+        <div className="card row" style={{ justifyContent: "space-between" }}>
+          <div>
+            <div className="kicker">Проектор</div>
+            <strong>Экран зала без ключей и без кнопок пульта</strong>
+          </div>
+          <div className="row">
+            <button
+              type="button"
+              onClick={() =>
+                window.open(`/display?code=${encodeURIComponent(code)}`, "_blank", "noopener,noreferrer")
+              }
+            >
+              Открыть на проектор
+            </button>
+            <button
+              type="button"
+              className="secondary"
+              onClick={async () => {
+                const url = `${window.location.origin}/display?code=${encodeURIComponent(code)}`;
+                try {
+                  await navigator.clipboard.writeText(url);
+                } catch {
+                  window.prompt("Ссылка на зал:", url);
+                }
+              }}
+            >
+              Скопировать ссылку зала
             </button>
           </div>
         </div>
